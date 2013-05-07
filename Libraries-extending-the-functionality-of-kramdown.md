@@ -1,0 +1,7 @@
+Here is a list of libraries that extend the functionality of kramdown by providing new parsers or converters or both:
+
+* [kramdown-rfc2629](https://github.com/cabo/kramdown-rfc2629#readme) (allows the generation of XML2RFC XML markup -- also known as RFC 2629 compliant markup).
+
+* [kramdown-gist](https://github.com/rfc1459/kramdown-gist#readme) (provides a new block level element for GitHub Gist embedding)
+
+* [kramdown-man](https://github.com/postmodern/kramdown-man#readme) (provides a kramdown-to-roff converter for writing man pages)
