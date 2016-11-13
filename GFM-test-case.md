@@ -9,3 +9,9 @@
 ### variable_name
 
 ### ;;
+
+
+  ~~~ ruby
+  x = Class.new do
+end
+~~~
