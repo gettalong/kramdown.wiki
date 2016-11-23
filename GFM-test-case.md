@@ -14,7 +14,7 @@
 
 ### with `code`
 
-### with &nbsp;space
+### with &nbsp;&Auml;&nbsp;space
 
 # Transliterated: Đây-là-ví-dụ
 
