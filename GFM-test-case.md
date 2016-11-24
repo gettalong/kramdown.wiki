@@ -16,6 +16,10 @@
 
 ### with &nbsp;&Auml;&nbsp;space
 
+### With “smart” quotes
+
+### With — typographic … symbols
+
 # Transliterated: Đây-là-ví-dụ
 
   ~~~ ruby
