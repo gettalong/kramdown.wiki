@@ -22,6 +22,8 @@
 
 # Transliterated: Đây-là-ví-dụ
 
+#### <i class="fa fa-globe"></i> Internet Access
+
   ~~~ ruby
   x = Class.new do
 end
