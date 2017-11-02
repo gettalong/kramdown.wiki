@@ -5,3 +5,5 @@ Here is a list of libraries that extend the functionality of kramdown by providi
 * [kramdown-gist](https://github.com/rfc1459/kramdown-gist#readme) (provides a new block level element for GitHub Gist embedding)
 
 * [kramdown-man](https://github.com/postmodern/kramdown-man#readme) (provides a kramdown-to-roff converter for writing man pages)
+
+* [kramdown-prismic](https://github.com/stormz/kramdown-prismic) (provides a kramdown-to-prismic converter for prismic's rich text format)
