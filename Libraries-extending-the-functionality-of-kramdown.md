@@ -9,3 +9,5 @@ Here is a list of libraries that extend the functionality of kramdown by providi
 * [kramdown-man](https://github.com/postmodern/kramdown-man#readme) (provides a kramdown-to-roff converter for writing man pages)
 
 * [kramdown-prismic](https://github.com/stormz/kramdown-prismic) (provides a kramdown-to-prismic converter for prismic's rich text format)
+
+* [kramdown-mermaid](https://github.com/38tter/kramdown-mermaid) (provides a text parser for mermaid.js syntax)
