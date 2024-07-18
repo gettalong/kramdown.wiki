@@ -1,4 +1,4 @@
-Here is a list of libraries that extend the functionality of kramdown by providing new parsers or converters or both:
+__Here is a list of libraries that extend the functionality of kramdown by providing new parsers or converters or both:
 
 * [kramdown-*](https://github.com/kramdown) (various parsers, converters, syntax highlighters and math engines that were extracted from the kramdown library)
 
